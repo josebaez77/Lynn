@@ -22,7 +22,7 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
   
   // Followers - Cambiar mensajes
   const messages = [
-    'Te quiero mucho, pequeña.',
+    'Te quiero mucho pequeña.',
     'Estar contigo me hace',
     'sentir inmensamente feliz.',
     'Gracias por cada sonrisa,',
